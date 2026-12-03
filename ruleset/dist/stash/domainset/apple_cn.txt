@@ -64,6 +64,7 @@ cn-smp-paymentservices.apple.com
 communities.apple.com
 configuration.apple.com
 configuration.apple.com.akadns.net
+configuration.ls.apple.com
 crl-lb.apple.com.akadns.net
 crl.apple.com
 cstat.apple.com
@@ -147,9 +148,11 @@ mesu.apple.com
 misc-assets.itunes.apple.com
 ml.cdn-apple.com
 music.apple.com
+musicstatus.itunes.apple.com
 musicstatus.music.apple.com
 mvod.itunes.apple.com
 myapp.itunes.apple.com
+mzstorekit.itunes.apple.com
 np-edge.itunes.apple.com
 ocsp.apple.com
 ocsp2.apple.com
@@ -169,6 +172,7 @@ podcasts.itunes.apple.com
 probe.siri.apple.com
 prod-support.apple-support.akadns.net
 publicassets.cdn-apple.com
+radio.itunes.apple.com
 s.mzstatic.com
 s1.mzstatic.com
 s2.mzstatic.com
@@ -269,6 +273,7 @@ xp.apple.com
 +.beatsbydre.com
 +.beatsbydre.com.cn
 +.beatsep.cn
++.captive.apple.com
 +.ecgapp.com.cn
 +.faceshift.cn
 +.homepod.cn

@@ -1,4 +1,3 @@
-www-cdn.icloud.com.akadns.net
 +.apple.com
 +.applemx-icloud.com
 +.icloud-content.com
@@ -6,6 +5,8 @@ www-cdn.icloud.com.akadns.net
 +.icloud-sandbox.com
 +.icloud.ch
 +.icloud.com
++.icloud.com.akadns.net
++.icloud.com.edgekey.net
 +.icloud.de
 +.icloud.ee
 +.icloud.fi

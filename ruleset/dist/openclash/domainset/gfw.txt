@@ -78,6 +78,7 @@ xtls.github.io
 +.lantern.io
 +.log.rw
 +.lokinet.org
++.manyvoices.news
 +.metacubex.one
 +.nftstorage.link
 +.ngrok-agent.com
@@ -107,6 +108,7 @@ xtls.github.io
 +.psiphon.ca
 +.psiphon3.com
 +.pwnedpasswords.com
++.remna.dev
 +.remna.st
 +.sagernet.org
 +.shadowlaunch.com
