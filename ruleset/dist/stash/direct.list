@@ -6424,8 +6424,6 @@ DOMAIN-SUFFIX,qwdjapp.com
 DOMAIN-SUFFIX,qweather.com
 DOMAIN-SUFFIX,qweather.net
 DOMAIN-SUFFIX,qweatherapi.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwps.cn
 DOMAIN-SUFFIX,qy.net
 DOMAIN-SUFFIX,qyer.com
@@ -17795,6 +17793,7 @@ IP-CIDR6,2001:df7:1480::/48,no-resolve
 IP-CIDR6,2001:df7:6600::/48,no-resolve
 IP-CIDR6,2001:df7:d940::/48,no-resolve
 IP-CIDR6,2001:df7:e580::/48,no-resolve
+IP-CIDR6,2001:df7:fd40::/48,no-resolve
 IP-CIDR6,2001:e08::/32,no-resolve
 IP-CIDR6,2001:e18::/32,no-resolve
 IP-CIDR6,2001:e80::/32,no-resolve
