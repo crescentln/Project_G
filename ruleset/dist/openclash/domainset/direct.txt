@@ -6333,6 +6333,7 @@ ykimg.alicdn.com
 +.qingstor.com
 +.qingting.fm
 +.qingtingai.net
++.qingtingfm.com
 +.qingtingtrip.com
 +.qingzhouip.com
 +.qiniu.com
