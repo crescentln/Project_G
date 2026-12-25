@@ -50,6 +50,5 @@ yuyin-httpdns.gslb.yy.com
 +.httpdnsmultiapivip.meituan.com
 +.httpdnsvip.meituan.com
 +.httpsdns.baidu.com
-+.kuaishou.httpdns.pro
 +.lofter.httpdns.c.163.com
 +.music.httpdns.c.163.com

@@ -11,6 +11,7 @@ ai.zhaomi.cn
 amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 amp-api-edge-lb.itunes-apple.com.akadns.net
 amp-api-edge.apps.apple.com
+amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api-search-edge.apps.apple.com
 amp-api-updates.apps.apple.com
@@ -275,6 +276,7 @@ s2.mzstatic.com
 s3.mzstatic.com
 s4.mzstatic.com
 s5.mzstatic.com
+sandbox.itunes.apple.com
 sdx.microsoft.com
 se-edge.itunes.apple.com
 se2.itunes.apple.com
@@ -887,7 +889,6 @@ ykimg.alicdn.com
 +.8uri.cn
 +.9.e.f.ip6.arpa
 +.90.100.in-addr.arpa
-+.900.la
 +.900cha.com
 +.91.100.in-addr.arpa
 +.91.com
@@ -1297,6 +1298,7 @@ ykimg.alicdn.com
 +.applogcdn.com
 +.applysquare.com
 +.applysquare.net
++.appmiaoda.com
 +.appracle.com
 +.apps.evozi.com
 +.appserviceenvironment.cn
@@ -3444,6 +3446,8 @@ ykimg.alicdn.com
 +.fixdown.com
 +.fjctyiptv.cn
 +.fjsen.com
++.flashcat.cloud
++.flashduty.com
 +.flgff.cn
 +.fliggy.com
 +.flowus.cn
@@ -4019,6 +4023,7 @@ ykimg.alicdn.com
 +.hitevision-solutions.com
 +.hitv.com
 +.hiu58.cn
++.hivoice.cn
 +.hiwifi.com
 +.hiyd.com
 +.hjapi.com
@@ -5432,6 +5437,7 @@ ykimg.alicdn.com
 +.markji.com
 +.marscode.cn
 +.marscode.com.cn
++.marvis.qq.com
 +.mashangfangxin.com
 +.mashort.cn
 +.matpool.com
@@ -5587,6 +5593,8 @@ ykimg.alicdn.com
 +.mijisou.com
 +.mikecrm.com
 +.mil.cn
++.mimo.mi.com
++.mimo.xiaomi.com
 +.minapp.com
 +.mincdn.com
 +.mindspore.cn
@@ -6895,6 +6903,7 @@ ykimg.alicdn.com
 +.stdaily.com
 +.steam302.xyz
 +.steampp.net
++.stepfun.com
 +.stkfanli.com
 +.sto-express.cn
 +.sto-express.com
@@ -6987,6 +6996,7 @@ ykimg.alicdn.com
 +.t3go.cn
 +.t8tms.com
 +.t9tms.com
++.tabbit.com
 +.tacool.com
 +.tadu.com
 +.tai3.cn
@@ -7561,6 +7571,7 @@ ykimg.alicdn.com
 +.unisdigital.com
 +.unisemicon.com
 +.unisoc.com
++.unisound.com
 +.unispc.com
 +.uniswdc.com
 +.unity.cn
@@ -7946,6 +7957,7 @@ ykimg.alicdn.com
 +.wenxiaozhan.com
 +.wenxiaozhan.net
 +.wenxin-ge.com
++.wenxin.baidu.com
 +.werepository.com.cn
 +.west.cn
 +.west95582.com
@@ -8430,7 +8442,6 @@ ykimg.alicdn.com
 +.yiwanzhushou.com
 +.yixc.com
 +.yixi.tv
-+.yiyan.baidu.com
 +.yiyaojd.com
 +.yiyouliao.com
 +.yizhibo.com
@@ -8592,6 +8603,7 @@ ykimg.alicdn.com
 +.yunxinfw.com
 +.yunxiu.com
 +.yunzhijia.com
++.yunzhisheng.cn
 +.yunzhuxue.com
 +.yupao.com
 +.yupaowang.com
