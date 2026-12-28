@@ -122,6 +122,7 @@ scholar.google.si
 scholar.google.sk
 scholar.googleusercontent.com
 scholar.l.google.com
+stitch.googleapis.com
 voice.telephony.goog
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
@@ -695,6 +696,7 @@ webchannel-alkalimakersuite-pa.clients6.google.com
 +.stadia.dev
 +.stcroixmosquito.com
 +.stcroixmosquitoproject.com
++.stitch.google.com
 +.stitch.withgoogle.com
 +.studywatchbyverily.com
 +.studywatchbyverily.org
