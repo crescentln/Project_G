@@ -351,6 +351,7 @@ webchannel-alkalimakersuite-pa.clients6.google.com
 +.google-syndication.com
 +.google.ad
 +.google.ae
++.google.ai
 +.google.al
 +.google.am
 +.google.as
@@ -564,6 +565,7 @@ webchannel-alkalimakersuite-pa.clients6.google.com
 +.googlefiber.com
 +.googlefiber.net
 +.googlefinland.com
++.googlegroups.com
 +.googlemail.com
 +.googlemaps.com
 +.googlepagecreator.com

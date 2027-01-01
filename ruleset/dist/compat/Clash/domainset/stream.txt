@@ -4,6 +4,7 @@ apl-hamivideo.cdn.hinet.net
 apple-tv-plus-press.apple.com
 chatscc-hamivideo2.cdn.hinet.net
 d1k2us671qcoau.cloudfront.net
+d1mgq2hv32qvw2.cloudfront.net
 d1v5ir2lpwr8os.cloudfront.net
 d22qjgkvxw22r6.cloudfront.net
 d25xi40x97liuc.cloudfront.net

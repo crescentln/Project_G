@@ -158,6 +158,7 @@ xz.pphimalayanrt.com
 +.bluearchive.jp
 +.bluearchive.nexon.com
 +.blz-contentstack.com
++.blzstatic.com
 +.bohemia.net
 +.boombeach.com
 +.bowsersinsidestory.com
@@ -724,6 +725,7 @@ xz.pphimalayanrt.com
 +.starcraft2.com
 +.starfox.com
 +.stargazer-games.com
++.starrails.com
 +.starwarsbattlefront.com
 +.starwarsbattlefront2.com
 +.starwarsfallenorder.com

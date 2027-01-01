@@ -19,6 +19,7 @@ www.quora.com.cdn.cloudflare.net
 +.advancediddetection.com
 +.airhorn.solutions
 +.airhornbot.com
++.alive.bar
 +.apiok.ru
 +.askfacebook.net
 +.askfacebook.org
@@ -613,6 +614,7 @@ www.quora.com.cdn.cloudflare.net
 +.twvid.com
 +.userapi.com
 +.userapi.ru
++.utopia.cool
 +.viewpointsfromfacebook.com
 +.vine.co
 +.vk-cdn.me

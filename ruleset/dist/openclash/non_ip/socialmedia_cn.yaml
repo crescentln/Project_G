@@ -62,6 +62,7 @@ payload:
   - 'DOMAIN-SUFFIX,hdslb.org'
   - 'DOMAIN-SUFFIX,hk.weibo.com'
   - 'DOMAIN-SUFFIX,hoopchina.com.cn'
+  - 'DOMAIN-SUFFIX,hstong.com'
   - 'DOMAIN-SUFFIX,huasheng.cn'
   - 'DOMAIN-SUFFIX,hupu.com'
   - 'DOMAIN-SUFFIX,hupucdn.com'

@@ -1,3 +1,4 @@
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN,disneyplus.com.ssl.sc.omtrdc.net
 DOMAIN,espn.api.edge.bamgrid.com
 DOMAIN,espn.hb.omtrdc.net
