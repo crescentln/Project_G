@@ -5754,6 +5754,7 @@ ykimg.alicdn.com
 +.mncmsidlab1.cn
 +.mndqlib.net
 +.mnw.cn
++.moark.com
 +.mob.com
 +.mobmore.com
 +.mobsdks.com
